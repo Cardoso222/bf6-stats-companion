@@ -2,7 +2,8 @@
 
 A Chrome extension that lets you compare your Battlefield 6 Battle Royale stats with friends directly on [tracker.gg](https://tracker.gg/bf6).
 
-![BF6 Stats Companion](image.png)
+<img width="1979" height="746" alt="image" src="https://github.com/user-attachments/assets/0dd8bee2-fc0f-46ff-97e1-b5023db03f56" />
+
 
 ## Features
 
