@@ -1,0 +1,445 @@
+/* BF6 Stats Companion - Injected Styles */
+
+#bf6-companion-btn {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff6b35 0%, #e85a2a 100%);
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.4);
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#bf6-companion-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 20px rgba(255, 107, 53, 0.5);
+}
+
+#bf6-companion-btn:active {
+  transform: scale(0.95);
+}
+
+#bf6-companion-btn svg {
+  width: 28px;
+  height: 28px;
+  fill: white;
+}
+
+/* Panel */
+#bf6-companion-panel {
+  position: fixed;
+  bottom: 92px;
+  left: 24px;
+  width: 400px;
+  max-height: 520px;
+  background: #1a1a2e;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  z-index: 999998;
+  overflow: hidden;
+  display: none;
+  flex-direction: column;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  color: #e4e4e7;
+}
+
+#bf6-companion-panel.open {
+  display: flex;
+  animation: slideUp 0.25s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Panel Header */
+.bf6-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  border-bottom: 1px solid #2d2d44;
+}
+
+.bf6-panel-header h2 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #ff6b35;
+  margin: 0;
+}
+
+.bf6-panel-close {
+  background: none;
+  border: none;
+  color: #6b7280;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.bf6-panel-close:hover {
+  color: #e4e4e7;
+  background: #2d2d44;
+}
+
+/* Panel Body */
+.bf6-panel-body {
+  padding: 16px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* Current Profile */
+.bf6-current-profile {
+  background: #16162a;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bf6-current-profile-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bf6-current-profile-name {
+  font-weight: 600;
+  color: #e4e4e7;
+}
+
+.bf6-current-profile-stats {
+  display: flex;
+  gap: 16px;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.bf6-current-profile-stats span {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.bf6-current-profile-stats .value {
+  color: #e4e4e7;
+  font-weight: 600;
+}
+
+.bf6-btn-add {
+  background: #ff6b35;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.bf6-btn-add:hover {
+  background: #e85a2a;
+}
+
+/* Actions Bar */
+.bf6-actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.bf6-btn-secondary {
+  flex: 1;
+  background: #2d2d44;
+  color: #e4e4e7;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.bf6-btn-secondary:hover {
+  background: #3d3d5c;
+}
+
+.bf6-btn-icon {
+  background: #2d2d44;
+  color: #9ca3af;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, color 0.2s;
+}
+
+.bf6-btn-icon:hover {
+  background: #3d3d5c;
+  color: #e4e4e7;
+}
+
+/* Comparison Table */
+.bf6-section-title {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #6b7280;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.bf6-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 16px;
+}
+
+.bf6-table th,
+.bf6-table td {
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.bf6-table th {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #6b7280;
+  font-weight: 500;
+  border-bottom: 1px solid #2d2d44;
+}
+
+.bf6-table td {
+  border-bottom: 1px solid #2d2d44;
+}
+
+.bf6-table tr:last-child td {
+  border-bottom: none;
+}
+
+.bf6-table tbody tr:hover {
+  background: #16162a;
+}
+
+.bf6-player-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bf6-player-name.is-you {
+  color: #ff6b35;
+  font-weight: 500;
+}
+
+.bf6-badge {
+  font-size: 9px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: #ff6b35;
+  color: #fff;
+  font-weight: 600;
+}
+
+.bf6-stat-value {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.bf6-stat-value.best {
+  color: #22c55e;
+}
+
+.bf6-btn-remove {
+  background: transparent;
+  color: #6b7280;
+  border: none;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+  border-radius: 4px;
+  transition: color 0.2s;
+}
+
+.bf6-btn-remove:hover {
+  color: #ef4444;
+}
+
+/* Insights */
+.bf6-insights {
+  background: #16162a;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.bf6-insights-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.bf6-insights-list li {
+  padding: 6px 0;
+  color: #9ca3af;
+  font-size: 13px;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.bf6-insights-list li::before {
+  content: "•";
+  color: #ff6b35;
+}
+
+/* Empty State */
+.bf6-empty {
+  text-align: center;
+  padding: 24px;
+  color: #6b7280;
+}
+
+/* Loading */
+.bf6-loading {
+  text-align: center;
+  padding: 32px;
+}
+
+.bf6-spinner {
+  width: 24px;
+  height: 24px;
+  border: 2px solid #2d2d44;
+  border-top-color: #ff6b35;
+  border-radius: 50%;
+  margin: 0 auto 12px;
+  animation: bf6spin 0.8s linear infinite;
+}
+
+@keyframes bf6spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.bf6-loading p {
+  color: #6b7280;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Modal */
+.bf6-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 1000000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.bf6-modal-overlay.open {
+  display: flex;
+}
+
+.bf6-modal {
+  background: #1a1a2e;
+  border-radius: 10px;
+  padding: 20px;
+  width: 340px;
+  border: 1px solid #2d2d44;
+}
+
+.bf6-modal h3 {
+  margin: 0 0 16px;
+  font-size: 15px;
+  color: #e4e4e7;
+}
+
+.bf6-modal input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #2d2d44;
+  border-radius: 6px;
+  background: #16162a;
+  color: #e4e4e7;
+  font-size: 13px;
+  margin-bottom: 16px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.bf6-modal input:focus {
+  border-color: #ff6b35;
+}
+
+.bf6-modal input::placeholder {
+  color: #6b7280;
+}
+
+.bf6-modal-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.bf6-modal-actions button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: background 0.2s;
+}
+
+.bf6-modal-actions .bf6-btn-cancel {
+  background: #2d2d44;
+  color: #e4e4e7;
+}
+
+.bf6-modal-actions .bf6-btn-cancel:hover {
+  background: #3d3d5c;
+}
+
+.bf6-modal-actions .bf6-btn-confirm {
+  background: #ff6b35;
+  color: white;
+}
+
+.bf6-modal-actions .bf6-btn-confirm:hover {
+  background: #e85a2a;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BF6 Stats Companion</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>BF6 Stats Companion</h1>
+    </header>
+
+    <section class="setup-section" id="setupSection">
+      <p class="setup-text">Set your tracker.gg profile to get started</p>
+      <div class="input-group">
+        <input type="text" id="myProfileInput" placeholder="Your profile URL or ID">
+        <button id="saveProfileBtn" class="btn btn-primary">Save</button>
+      </div>
+    </section>
+
+    <section class="actions" id="actionsSection" style="display: none;">
+      <button id="addFriendBtn" class="btn btn-secondary">+ Add Friend</button>
+      <button id="refreshBtn" class="btn btn-icon" title="Refresh stats">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M23 4v6h-6M1 20v-6h6M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/>
+        </svg>
+      </button>
+    </section>
+
+    <div id="addFriendModal" class="modal" style="display: none;">
+      <div class="modal-content">
+        <h3>Add Friend</h3>
+        <input type="text" id="friendInput" placeholder="Friend's profile URL or ID">
+        <div class="modal-actions">
+          <button id="cancelAddBtn" class="btn btn-secondary">Cancel</button>
+          <button id="confirmAddBtn" class="btn btn-primary">Add</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="comparison" id="comparisonSection" style="display: none;">
+      <h2>Stats Comparison</h2>
+      <div class="table-container">
+        <table class="stats-table">
+          <thead>
+            <tr>
+              <th>Player</th>
+              <th>K/D</th>
+              <th>Win %</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="statsTableBody">
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="insights" id="insightsSection" style="display: none;">
+      <h2>Insights</h2>
+      <ul id="insightsList" class="insights-list">
+      </ul>
+    </section>
+
+    <section class="loading" id="loadingSection" style="display: none;">
+      <div class="spinner"></div>
+      <p>Loading stats...</p>
+    </section>
+
+    <section class="error" id="errorSection" style="display: none;">
+      <p id="errorMessage"></p>
+      <button id="retryBtn" class="btn btn-secondary">Retry</button>
+    </section>
+  </div>
+
+  <script src="popup.js" type="module"></script>
+</body>
+</html>
